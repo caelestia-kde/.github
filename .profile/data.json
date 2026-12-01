@@ -1,7 +1,7 @@
 {
- "key": "ce6eedbe",
- "stars": 1150,
- "contributions": 307,
+ "key": "47b9f8d3",
+ "stars": 1152,
+ "contributions": 3046,
  "repos": 5,
  "followers": 7,
  "languages": [
@@ -19,11 +19,11 @@
   ],
   [
    "JavaScript",
-   640521
+   641019
   ],
   [
    "Astro",
-   123913
+   109058
   ],
   [
    "CMake",
@@ -31,55 +31,55 @@
   ],
   [
    "CSS",
-   39801
+   41557
   ]
  ],
  "days": [
   [
    {
-    "c": 4,
+    "c": 46,
     "day": 15,
     "today": false
    },
    {
-    "c": 3,
+    "c": 55,
     "day": 16,
     "today": false
    },
    {
-    "c": 3,
+    "c": 50,
     "day": 17,
     "today": false
    },
    {
-    "c": 11,
+    "c": 8,
     "day": 18,
     "today": false
    },
    {
-    "c": 6,
+    "c": 11,
     "day": 19,
     "today": false
    },
    {
-    "c": 29,
+    "c": 24,
     "day": 20,
     "today": false
    },
    {
-    "c": 21,
+    "c": 16,
     "day": 21,
     "today": false
    }
   ],
   [
    {
-    "c": 38,
+    "c": 26,
     "day": 22,
     "today": false
    },
    {
-    "c": 19,
+    "c": 13,
     "day": 23,
     "today": false
    },
@@ -111,16 +111,20 @@
   ],
   [
    {
-    "c": 28,
+    "c": 15,
     "day": 29,
     "today": false
    },
    {
-    "c": 7,
+    "c": 4,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,8 +132,8 @@
   ]
  ],
  "streak": {
-  "current": 23,
-  "longest": 23
+  "current": 30,
+  "longest": 30
  },
  "pins": [
   {
@@ -137,7 +141,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1144,
+   "stars": 1145,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -166,7 +170,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1144,
+   "stars": 1145,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -189,21 +193,21 @@
    "topics": []
   },
   {
+   "name": "website",
+   "url": "https://github.com/caelestia-kde/website",
+   "text": "Caelestia-KDE Website",
+   "fork": false,
+   "stars": 1,
+   "language": "Astro",
+   "topics": []
+  },
+  {
    "name": "wallpaper-collection",
    "url": "https://github.com/caelestia-kde/wallpaper-collection",
    "text": "Fork of dharmx's walls for caelestia-kde",
    "fork": true,
    "stars": 0,
    "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "website",
-   "url": "https://github.com/caelestia-kde/website",
-   "text": "Caelestia-KDE Website",
-   "fork": false,
-   "stars": 0,
-   "language": "Astro",
    "topics": []
   },
   {
