@@ -1,7 +1,7 @@
 {
- "key": "47b9f8d3",
- "stars": 1152,
- "contributions": 3046,
+ "key": "1ccf7579",
+ "stars": 1155,
+ "contributions": 20,
  "repos": 5,
  "followers": 7,
  "languages": [
@@ -37,86 +37,86 @@
  "days": [
   [
    {
-    "c": 46,
+    "c": 0,
     "day": 15,
     "today": false
    },
    {
-    "c": 55,
+    "c": 0,
     "day": 16,
     "today": false
    },
    {
-    "c": 50,
+    "c": 0,
     "day": 17,
     "today": false
    },
    {
-    "c": 8,
+    "c": 1,
     "day": 18,
     "today": false
    },
    {
-    "c": 11,
+    "c": 0,
     "day": 19,
     "today": false
    },
    {
-    "c": 24,
+    "c": 0,
     "day": 20,
     "today": false
    },
    {
-    "c": 16,
+    "c": 0,
     "day": 21,
     "today": false
    }
   ],
   [
    {
-    "c": 26,
+    "c": 0,
     "day": 22,
     "today": false
    },
    {
-    "c": 13,
+    "c": 0,
     "day": 23,
     "today": false
    },
    {
-    "c": 3,
+    "c": 0,
     "day": 24,
     "today": false
    },
    {
-    "c": 3,
+    "c": 0,
     "day": 25,
     "today": false
    },
    {
-    "c": 2,
+    "c": 0,
     "day": 26,
     "today": false
    },
    {
-    "c": 3,
+    "c": 0,
     "day": 27,
     "today": false
    },
    {
-    "c": 3,
+    "c": 0,
     "day": 28,
     "today": false
    }
   ],
   [
    {
-    "c": 15,
+    "c": 0,
     "day": 29,
     "today": false
    },
    {
-    "c": 4,
+    "c": 0,
     "day": 30,
     "today": false
    },
@@ -132,8 +132,8 @@
   ]
  ],
  "streak": {
-  "current": 30,
-  "longest": 30
+  "current": 0,
+  "longest": 1
  },
  "pins": [
   {
@@ -141,7 +141,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1145,
+   "stars": 1147,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -170,7 +170,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1145,
+   "stars": 1147,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -197,7 +197,7 @@
    "url": "https://github.com/caelestia-kde/website",
    "text": "Caelestia-KDE Website",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Astro",
    "topics": []
   },
