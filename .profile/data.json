@@ -1,7 +1,7 @@
 {
- "key": "ca9cae83",
- "stars": 1179,
- "contributions": 3085,
+ "key": "4a8944f7",
+ "stars": 1183,
+ "contributions": 20,
  "repos": 5,
  "followers": 7,
  "languages": [
@@ -37,86 +37,86 @@
  "days": [
   [
    {
-    "c": 26,
+    "c": 0,
     "day": 22,
     "today": false
    },
    {
-    "c": 13,
+    "c": 0,
     "day": 23,
     "today": false
    },
    {
-    "c": 3,
+    "c": 0,
     "day": 24,
     "today": false
    },
    {
-    "c": 3,
+    "c": 0,
     "day": 25,
     "today": false
    },
    {
-    "c": 2,
+    "c": 0,
     "day": 26,
     "today": false
    },
    {
-    "c": 3,
+    "c": 0,
     "day": 27,
     "today": false
    },
    {
-    "c": 3,
+    "c": 0,
     "day": 28,
     "today": false
    }
   ],
   [
    {
-    "c": 25,
+    "c": 0,
     "day": 29,
     "today": false
    },
    {
-    "c": 17,
+    "c": 0,
     "day": 30,
     "today": false
    },
    {
-    "c": 2,
+    "c": 0,
     "day": 1,
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 2,
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 3,
     "today": false
    },
    {
-    "c": 4,
+    "c": 0,
     "day": 4,
     "today": false
    },
    {
-    "c": 3,
+    "c": 0,
     "day": 5,
     "today": false
    }
   ],
   [
    {
-    "c": 3,
+    "c": 0,
     "day": 6,
     "today": false
    },
    {
-    "c": 2,
+    "c": 0,
     "day": 7,
     "today": false
    },
@@ -132,8 +132,8 @@
   ]
  ],
  "streak": {
-  "current": 37,
-  "longest": 37
+  "current": 0,
+  "longest": 1
  },
  "pins": [
   {
@@ -141,7 +141,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1171,
+   "stars": 1175,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -170,7 +170,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1171,
+   "stars": 1175,
    "language": "QML",
    "topics": [
     "caelestia",
