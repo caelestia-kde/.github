@@ -1,9 +1,9 @@
 {
- "key": "812be90c",
- "stars": 1188,
+ "key": "802dbfc1",
+ "stars": 1194,
  "contributions": 20,
  "repos": 5,
- "followers": 7,
+ "followers": 9,
  "languages": [
   [
    "QML",
@@ -11,7 +11,7 @@
   ],
   [
    "Python",
-   5096619
+   5090340
   ],
   [
    "C++",
@@ -19,19 +19,19 @@
   ],
   [
    "JavaScript",
-   652094
+   657000
   ],
   [
-   "Astro",
-   110030
+   "CSS",
+   97361
+  ],
+  [
+   "HTML",
+   46039
   ],
   [
    "CMake",
    42338
-  ],
-  [
-   "CSS",
-   41365
   ]
  ],
  "days": [
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
@@ -149,7 +153,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1180,
+   "stars": 1186,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -178,7 +182,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1180,
+   "stars": 1186,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -206,7 +210,7 @@
    "text": "Caelestia-KDE Website",
    "fork": false,
    "stars": 2,
-   "language": "Astro",
+   "language": "CSS",
    "topics": []
   },
   {
