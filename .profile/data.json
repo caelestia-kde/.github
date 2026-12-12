@@ -1,9 +1,9 @@
 {
- "key": "802dbfc1",
- "stars": 1194,
- "contributions": 20,
+ "key": "1f251627",
+ "stars": 1197,
+ "contributions": 3049,
  "repos": 5,
- "followers": 9,
+ "followers": 10,
  "languages": [
   [
    "QML",
@@ -19,15 +19,15 @@
   ],
   [
    "JavaScript",
-   657000
+   658529
   ],
   [
    "CSS",
-   97361
+   92956
   ],
   [
    "HTML",
-   46039
+   42586
   ],
   [
    "CMake",
@@ -37,96 +37,96 @@
  "days": [
   [
    {
-    "c": 0,
+    "c": 21,
     "day": 22,
     "today": false
    },
    {
-    "c": 0,
+    "c": 14,
     "day": 23,
     "today": false
    },
    {
-    "c": 0,
+    "c": 10,
     "day": 24,
     "today": false
    },
    {
-    "c": 0,
+    "c": 15,
     "day": 25,
     "today": false
    },
    {
-    "c": 0,
+    "c": 15,
     "day": 26,
     "today": false
    },
    {
-    "c": 0,
+    "c": 10,
     "day": 27,
     "today": false
    },
    {
-    "c": 0,
+    "c": 22,
     "day": 28,
     "today": false
    }
   ],
   [
    {
-    "c": 0,
+    "c": 3,
     "day": 29,
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 30,
     "today": false
    },
    {
-    "c": 0,
+    "c": 11,
     "day": 1,
     "today": false
    },
    {
-    "c": 0,
+    "c": 20,
     "day": 2,
     "today": false
    },
    {
-    "c": 0,
+    "c": 24,
     "day": 3,
     "today": false
    },
    {
-    "c": 0,
+    "c": 34,
     "day": 4,
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 5,
     "today": false
    }
   ],
   [
    {
-    "c": 0,
+    "c": 4,
     "day": 6,
     "today": false
    },
    {
-    "c": 0,
+    "c": 20,
     "day": 7,
     "today": false
    },
    {
-    "c": 0,
+    "c": 36,
     "day": 8,
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 9,
     "today": false
    },
@@ -138,14 +138,18 @@
    {
     "c": 0,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
   "current": 0,
-  "longest": 1
+  "longest": 105
  },
  "pins": [
   {
@@ -153,7 +157,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1186,
+   "stars": 1189,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -182,7 +186,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1186,
+   "stars": 1189,
    "language": "QML",
    "topics": [
     "caelestia",
