@@ -1,9 +1,9 @@
 {
- "key": "442ab5a",
- "stars": 1222,
+ "key": "5e4d08db",
+ "stars": 1225,
  "contributions": 3295,
  "repos": 5,
- "followers": 12,
+ "followers": 13,
  "languages": [
   [
    "QML",
@@ -153,7 +153,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1213,
+   "stars": 1215,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -183,7 +183,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1213,
+   "stars": 1215,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -211,7 +211,7 @@
    "url": "https://github.com/caelestia-kde/website",
    "text": "Caelestia-KDE Website",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "CSS",
    "topics": []
   },
