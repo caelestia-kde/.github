@@ -1,6 +1,6 @@
 {
- "key": "a4cc934c",
- "stars": 1226,
+ "key": "8282b3ed",
+ "stars": 1221,
  "contributions": 3295,
  "repos": 5,
  "followers": 13,
@@ -155,9 +155,9 @@
   {
    "name": "caelestia",
    "url": "https://github.com/caelestia-kde/caelestia",
-   "text": "Caelestia ported to KDE Plasma 6",
+   "text": "Caelestia shell ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1216,
+   "stars": 1211,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -168,7 +168,8 @@
     "qt6",
     "quickshell",
     "wayland",
-    "rice"
+    "rice",
+    "shell"
    ]
   },
   {
@@ -185,9 +186,9 @@
   {
    "name": "caelestia",
    "url": "https://github.com/caelestia-kde/caelestia",
-   "text": "Caelestia ported to KDE Plasma 6",
+   "text": "Caelestia shell ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1216,
+   "stars": 1211,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -198,7 +199,8 @@
     "qt6",
     "quickshell",
     "wayland",
-    "rice"
+    "rice",
+    "shell"
    ]
   },
   {
