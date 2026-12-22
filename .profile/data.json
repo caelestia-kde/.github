@@ -1,17 +1,17 @@
 {
- "key": "ce04093b",
- "stars": 1230,
- "contributions": 3957,
+ "key": "a1d7cc01",
+ "stars": 1232,
+ "contributions": 3881,
  "repos": 5,
- "followers": 13,
+ "followers": 14,
  "languages": [
   [
    "QML",
-   6105267
+   6106498
   ],
   [
    "Python",
-   5285472
+   5286906
   ],
   [
    "C++",
@@ -37,27 +37,27 @@
  "days": [
   [
    {
-    "c": 4,
+    "c": 7,
     "day": 6,
     "today": false
    },
    {
-    "c": 20,
+    "c": 22,
     "day": 7,
     "today": false
    },
    {
-    "c": 52,
+    "c": 54,
     "day": 8,
     "today": false
    },
    {
-    "c": 56,
+    "c": 58,
     "day": 9,
     "today": false
    },
    {
-    "c": 50,
+    "c": 52,
     "day": 10,
     "today": false
    },
@@ -74,17 +74,17 @@
   ],
   [
    {
-    "c": 110,
+    "c": 103,
     "day": 13,
     "today": false
    },
    {
-    "c": 69,
+    "c": 58,
     "day": 14,
     "today": false
    },
    {
-    "c": 65,
+    "c": 60,
     "day": 15,
     "today": false
    },
@@ -94,33 +94,37 @@
     "today": false
    },
    {
-    "c": 50,
+    "c": 52,
     "day": 17,
     "today": false
    },
    {
-    "c": 47,
+    "c": 51,
     "day": 18,
     "today": false
    },
    {
-    "c": 45,
+    "c": 50,
     "day": 19,
     "today": false
    }
   ],
   [
    {
-    "c": 30,
+    "c": 28,
     "day": 20,
     "today": false
    },
    {
-    "c": 1,
+    "c": 3,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -137,7 +141,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia shell ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1220,
+   "stars": 1222,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -168,7 +172,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia shell ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1220,
+   "stars": 1222,
    "language": "QML",
    "topics": [
     "caelestia",
